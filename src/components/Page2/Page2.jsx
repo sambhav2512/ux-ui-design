@@ -1,14 +1,17 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import Header from './Header'
 import Rest from './Rest'
+import { PeopleData2 } from '../context/People'
 
-const Page2 = (props) => {
+const Page2 = () => { 
+const data2 = useContext(PeopleData2)
+console.log(data2)
   return (
     <div className='h-screen w-full'>
       <Header/>
      <div className='flex flex-wrap gap-5 px-8 py-1'>
-      {props.users.map(function(elem){
-       return <Rest text={elem.text}/>
+      {data2.map(function(elem , idx){
+        return <Rest key={idx} elem={elem}/>
       })}
      </div>  
     </div>

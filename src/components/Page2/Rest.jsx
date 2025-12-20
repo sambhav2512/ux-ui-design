@@ -7,8 +7,8 @@ const Rest = (props) => {
         <h2 className='text-3xl bg-white rounded-full w-9 h-9 items-center flex justify-center'>↗</h2>
         </div>
         <div>
-            <h3 className='font-light text-white'>{props.text}</h3>
-        </div>
+            <h3 className='font-light text-white'>{props.elem.text}</h3>
+        </div> 
       </div>
   )
 }
